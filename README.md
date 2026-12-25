@@ -129,12 +129,24 @@ kuroko/
 ├── src/
 │   ├── KurokoHUD.swift         # Stealth NSPanel, WKWebView live chat, replay feed, hotkeys
 │   └── VerifyStealth.swift     # ScreenCaptureKit + CGWindowList 0-leak verifier
+├── prompts/
+│   ├── README.md               # Prompt & playbook authoring contract
+│   └── playbooks/              # Reusable intent-based agent playbooks
 ├── assets/
 │   ├── kuroko_hero.jpg         # Hero banner
+│   ├── kuroko_hero.prompt.txt  # Hero banner prompt provenance
 │   ├── kuroko_demo.mp4         # Live OBS stealth vs exposure proof video (1080p H.264, 1.9 MB)
 │   ├── kuroko_demo_poster.jpg  # Video poster frame
 │   ├── kuroko_demo.gif         # Floating HUD replay GIF
 │   └── sample_masked_chat.json # Anonymized replay chat sample
+├── .github/                    # PR & issue templates
+├── AGENTS.md                   # Canonical instructions for AI coding agents
+├── CLAUDE.md                   # Claude Code entrypoint (@AGENTS.md)
+├── CONTEXT.md                  # Domain glossary
+├── CONTRIBUTING.md             # Branch strategy, worktrees, verification gates, DCO
+├── SECURITY.md                 # Vulnerability disclosure & stealth scope
+├── CHANGES.md                  # Release changelog
+├── VERSION                     # Canonical version pin
 ├── build.sh                    # Compile & ad-hoc sign Kuroko.app + VerifyStealth
 ├── README.md
 ├── README.ko.md
@@ -142,6 +154,14 @@ kuroko/
 ```
 
 ---
+
+## Contributing, Agent Harness & Governance
+
+- **Collaboration & Branch Strategy**: [CONTRIBUTING.md](CONTRIBUTING.md)
+- **Agent Instructions & Prompt Management**: [AGENTS.md](AGENTS.md), [CLAUDE.md](CLAUDE.md), [prompts/README.md](prompts/README.md)
+- **Domain Glossary**: [CONTEXT.md](CONTEXT.md)
+- **Security Policy**: [SECURITY.md](SECURITY.md)
+- **Changelog**: [CHANGES.md](CHANGES.md)
 
 ## Related Project
 

@@ -110,6 +110,15 @@ open -a ./Kuroko.app --args --replay-demo
 
 ---
 
+## 협업 규칙 및 에이전트 관리 문서
+
+- 협업 규칙과 브랜치 전략: [CONTRIBUTING.md](CONTRIBUTING.md)
+- 에이전트 공통 지침: [AGENTS.md](AGENTS.md) 및 [CLAUDE.md](CLAUDE.md)
+- 프롬프트 플레이북 관리: [prompts/README.md](prompts/README.md)
+- 도메인 용어 사전: [CONTEXT.md](CONTEXT.md)
+- 보안 정책: [SECURITY.md](SECURITY.md)
+- 변경 이력: [CHANGES.md](CHANGES.md)
+
 ## 연관 프로젝트
 
 - **[Rikugan (六眼)](https://github.com/mangowhoiscloud/rikugan)** — 화면 공유에 잡히지 않는 macOS 실시간 영어 미팅 HUD

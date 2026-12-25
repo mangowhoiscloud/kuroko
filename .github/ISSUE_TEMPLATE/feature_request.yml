@@ -1,0 +1,18 @@
+name: Feature request
+description: Propose a new HUD capability, hotkey, or platform integration
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or streaming workflow need
+      placeholder: "Describe what happens during a live stream today and what you want instead."
+    validations:
+      required: true
+  - type: textarea
+    id: done-check
+    attributes:
+      label: Verifiable done check
+      placeholder: "How can we verify the feature works without weakening OBS stealth?"
+    validations:
+      required: true

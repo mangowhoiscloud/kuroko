@@ -1,0 +1,8 @@
+Generate a sleek, ultra-clean 16:9 wide hero banner image for a macOS developer tool called Kuroko (a stealth one-way floating chat HUD that is invisible to OBS screen capture, sibling project to Rikugan).
+
+Visual direction (Apple-grade obsidian optical studio aesthetic):
+- Deep obsidian midnight dark background (#060A13 to #0B1120) with subtle radial studio vignette.
+- Centerpiece: a sculptural, translucent frosted obsidian glass one-way mirror / stealth prism cube with a floating translucent glass veil pane suspended in dark space, surrounded by delicate concentric refractive optical rings.
+- Soft cyan (#38BDF8), ice blue (#BAE6FD), and subtle violet (#A855F7) edge lighting and chromatic glass refraction — symbolizing a one-way veil where light passes cleanly to the viewer on one side while remaining cloaked in shadow on the broadcast side.
+- Strictly NO text, NO letters, NO logos, NO UI screenshots, NO people. Pure minimalist architectural glass/light sculpture.
+- Aspect ratio: 16:9 widescreen, high detail, crisp edges.

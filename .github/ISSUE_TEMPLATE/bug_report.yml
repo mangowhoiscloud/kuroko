@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a stealth leakage, OBS toggle issue, or macOS UI bug
+labels: ["bug"]
+body:
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "e.g. macOS 15.4 / 27.0 (output of sw_vers)"
+    validations:
+      required: true
+  - type: input
+    id: obs
+    attributes:
+      label: Capture app & version
+      placeholder: "e.g. OBS Studio 32.2.2 (macOS Display Capture)"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Build with bash build.sh
+        2. Launch Kuroko.app
+        3. Toggle Exposure -> Stealth
+    validations:
+      required: true
+  - type: textarea
+    id: verify
+    attributes:
+      label: VerifyStealth output
+      render: json
+      placeholder: "Paste output of ./.build/VerifyStealth"
+    validations:
+      required: false
