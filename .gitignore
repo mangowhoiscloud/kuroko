@@ -1,0 +1,13 @@
+# Swift build artifacts & local app bundles
+.build/
+*.app/
+*.dSYM/
+
+# Local config & runtime state
+.env
+.env.local
+local/
+*.log
+
+# macOS
+.DS_Store

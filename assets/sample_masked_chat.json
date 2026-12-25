@@ -1,0 +1,230 @@
+{
+  "sourceVideoId": "jSpaMszawV0",
+  "sourceTitle": "장비 업글, 머리 자름. 소뱅 해커톤 본선 - Pleos 공모전 토크, 에이전트 잡담",
+  "messages": [
+    {
+      "id": 1,
+      "timestamp": "2:40",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "반갑습니다"
+    },
+    {
+      "id": 2,
+      "timestamp": "2:46",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "오늘은 래퍼 본체로 오셨나여?"
+    },
+    {
+      "id": 3,
+      "timestamp": "3:20",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "목소리가 안들리네여"
+    },
+    {
+      "id": 4,
+      "timestamp": "5:40",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "소리가"
+    },
+    {
+      "id": 5,
+      "timestamp": "5:43",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "안들립니다"
+    },
+    {
+      "id": 6,
+      "timestamp": "6:39",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "이젠 잘들리네여"
+    },
+    {
+      "id": 7,
+      "timestamp": "8:01",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "허허"
+    },
+    {
+      "id": 8,
+      "timestamp": "8:26",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "m5 울트라"
+    },
+    {
+      "id": 9,
+      "timestamp": "8:30",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "사셨나여?"
+    },
+    {
+      "id": 10,
+      "timestamp": "9:02",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "좋네여"
+    },
+    {
+      "id": 11,
+      "timestamp": "9:23",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "램은 높을수록 좋아요"
+    },
+    {
+      "id": 12,
+      "timestamp": "9:34",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "로컬모델돌려도 요즘 stara로 렘으로 같이해서 돌려서"
+    },
+    {
+      "id": 13,
+      "timestamp": "9:42",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "모랬는데여?"
+    },
+    {
+      "id": 14,
+      "timestamp": "10:16",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "세션별로 엄청 먹어서 무거워지면 세션 보관처리하고해야함"
+    },
+    {
+      "id": 15,
+      "timestamp": "11:16",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "전 모든 세션 모니터링해서 누적토큰 50억넘거나 렌더러 용량을 많이먹으면 알림오게끔해놓음"
+    },
+    {
+      "id": 16,
+      "timestamp": "11:19",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "보관처리하려구"
+    },
+    {
+      "id": 17,
+      "timestamp": "11:47",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "하긴 그것조차도 리소스니 ㅎ"
+    },
+    {
+      "id": 18,
+      "timestamp": "12:08",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "맞어 답변속도 엄청 느려지고"
+    },
+    {
+      "id": 19,
+      "timestamp": "13:37",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "빡세네요"
+    },
+    {
+      "id": 20,
+      "timestamp": "14:33",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "로컬 커밋만 하시는거?"
+    },
+    {
+      "id": 21,
+      "timestamp": "19:52",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "오"
+    },
+    {
+      "id": 22,
+      "timestamp": "20:02",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "이걸 망고님이 개발하신거?"
+    },
+    {
+      "id": 23,
+      "timestamp": "20:08",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "현대차 홈페이지에 있을법한데"
+    },
+    {
+      "id": 24,
+      "timestamp": "21:20",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "무겁네여"
+    },
+    {
+      "id": 25,
+      "timestamp": "23:26",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "ㅋㅋ"
+    },
+    {
+      "id": 26,
+      "timestamp": "23:53",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "그 사이에 돈 많이 버시면되져"
+    },
+    {
+      "id": 27,
+      "timestamp": "26:30",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "부럽다"
+    },
+    {
+      "id": 28,
+      "timestamp": "26:44",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "직장인도 해커톤 참여 가능할까여? 일정적으로 불가능하려나?"
+    },
+    {
+      "id": 29,
+      "timestamp": "27:06",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "주말에 하면 가능하긴한데"
+    },
+    {
+      "id": 30,
+      "timestamp": "27:09",
+      "author": "@u****",
+      "color": "#38BDF8",
+      "message": "평일에도 하져?"
+    },
+    {
+      "id": 31,
+      "timestamp": "39:43",
+      "author": "@든****",
+      "color": "#A855F7",
+      "message": "6.1 sol 이랑 6.0 Astra랑 차이가 큰가요? Astra를 쓰는 이유가 무엇인지 궁금해요"
+    },
+    {
+      "id": 32,
+      "timestamp": "41:23",
+      "author": "@든****",
+      "color": "#A855F7",
+      "message": "답변 감사합니다!"
+    }
+  ]
+}
