@@ -22,6 +22,18 @@
 
 **Kuroko**는 전체 화면 앱과 모든 스페이스 위에 YouTube 실시간 채팅을 띄워 주면서 OBS macOS 화면 캡처나 Zoom, Google Meet 화면 공유에서는 보이지 않도록 차단합니다. 방송 중 채팅창을 시청자에게 잠깐 보여 주고 싶을 때는 버튼 한 번이나 `⌃⌥S`로 재실행 없이 노출과 비노출을 바로 오갈 수 있습니다.
 
+### OBS 실시간 비노출과 노출 전환 데모 영상
+
+아래 미리보기를 누르면 [`assets/kuroko_demo.mp4`](https://github.com/mangowhoiscloud/kuroko/raw/main/assets/kuroko_demo.mp4) 원본 데모 영상을 볼 수 있습니다. 실제 화면 오른쪽 위에는 채팅 HUD가 떠 있지만 중앙의 OBS 미리보기 화면에는 전혀 잡히지 않으며, 버튼 하나로 노출과 비노출이 즉시 전환됩니다.
+
+<p align="center">
+  <a href="https://github.com/mangowhoiscloud/kuroko/raw/main/assets/kuroko_demo.mp4">
+    <img src="assets/kuroko_demo_poster.jpg" alt="Kuroko OBS 비노출 실측 데모 영상 보기" width="92%" />
+  </a>
+</p>
+
+### 플로팅 채팅 HUD 미리보기
+
 <p align="center">
   <img src="assets/kuroko_demo.gif" alt="Kuroko 실시간 채팅 HUD 데모" width="92%" />
 </p>

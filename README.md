@@ -22,6 +22,18 @@ In kabuki theater, a **Kuroko (黒子)** stands right on stage assisting the per
 
 **Kuroko** floats your YouTube Live chat directly above every app and full-screen Space on macOS without appearing in OBS `Display Capture` (ScreenCaptureKit), Zoom, or Google Meet. Whenever you actually want viewers to see the chat on stream, one click (or `⌃⌥S`) switches between **Stealth** and **Exposed** live—without restarting OBS or losing your chat feed.
 
+### Live OBS Stealth vs Exposure Proof (`1080p H.264`, 1.9 MB)
+
+Click the preview below to watch [`assets/kuroko_demo.mp4`](https://github.com/mangowhoiscloud/kuroko/raw/main/assets/kuroko_demo.mp4) — Kuroko sits visibly in the top-right corner of the desktop while remaining completely absent inside the OBS Display Capture preview, then toggles Exposure/Stealth live:
+
+<p align="center">
+  <a href="https://github.com/mangowhoiscloud/kuroko/raw/main/assets/kuroko_demo.mp4">
+    <img src="assets/kuroko_demo_poster.jpg" alt="Watch Kuroko Live OBS Stealth Demo Video" width="92%" />
+  </a>
+</p>
+
+### Floating Chat HUD Preview (Masked Replay Feed)
+
 <p align="center">
   <img src="assets/kuroko_demo.gif" alt="Kuroko Floating Live Chat HUD Demo" width="92%" />
 </p>
@@ -119,7 +131,9 @@ kuroko/
 │   └── VerifyStealth.swift     # ScreenCaptureKit + CGWindowList 0-leak verifier
 ├── assets/
 │   ├── kuroko_hero.jpg         # Hero banner
-│   ├── kuroko_demo.gif         # Demo recording
+│   ├── kuroko_demo.mp4         # Live OBS stealth vs exposure proof video (1080p H.264, 1.9 MB)
+│   ├── kuroko_demo_poster.jpg  # Video poster frame
+│   ├── kuroko_demo.gif         # Floating HUD replay GIF
 │   └── sample_masked_chat.json # Anonymized replay chat sample
 ├── build.sh                    # Compile & ad-hoc sign Kuroko.app + VerifyStealth
 ├── README.md
