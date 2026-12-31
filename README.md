@@ -22,6 +22,20 @@ In kabuki theater, a **Kuroko (黒子)** stands right on stage assisting the per
 
 **Kuroko** floats your YouTube Live chat directly above every app and full-screen Space on macOS without appearing in OBS `Display Capture` (ScreenCaptureKit), Zoom, or Google Meet. Whenever you actually want viewers to see the chat on stream, one click (or `⌃⌥S`) switches between **Stealth** and **Exposed** live—without restarting OBS or losing your chat feed.
 
+### Built & Demonstrated Live on YouTube (`21:55–23:02`)
+
+Kuroko was built live on air during a YouTube stream and demonstrated on the spot starting at [**21:55**](https://www.youtube.com/watch?v=Y6Dv98GTu38&t=1315s):
+
+- [`21:55`](https://www.youtube.com/watch?v=Y6Dv98GTu38&t=1315s) — Unveiling the freshly built chat HUD invisible to both OBS broadcast capture and system screenshots
+- [`22:27`](https://www.youtube.com/watch?v=Y6Dv98GTu38&t=1347s) — Showing the floating chat window visible locally on the streamer's display while absent from the OBS stream
+- [`22:57`](https://www.youtube.com/watch?v=Y6Dv98GTu38&t=1377s) — Explaining how Kuroko derives from [Rikugan](https://github.com/mangowhoiscloud/rikugan)'s capture-invisible panel architecture
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Y6Dv98GTu38&t=1315s">
+    <img src="https://i.ytimg.com/vi/Y6Dv98GTu38/maxresdefault.jpg" alt="Watch Kuroko Live Stream Introduction and Demo (starts at 21:55)" width="92%" />
+  </a>
+</p>
+
 ### Live OBS Stealth vs Exposure Proof (`1080p H.264`, 1.9 MB)
 
 Click the preview below to watch [`assets/kuroko_demo.mp4`](https://github.com/mangowhoiscloud/kuroko/raw/main/assets/kuroko_demo.mp4) — Kuroko sits visibly in the top-right corner of the desktop while remaining completely absent inside the OBS Display Capture preview, then toggles Exposure/Stealth live:

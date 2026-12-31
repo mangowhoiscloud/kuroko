@@ -22,6 +22,20 @@
 
 **Kuroko**는 전체 화면 앱과 모든 스페이스 위에 YouTube 실시간 채팅을 띄워 주면서 OBS macOS 화면 캡처나 Zoom, Google Meet 화면 공유에서는 보이지 않도록 차단합니다. 방송 중 채팅창을 시청자에게 잠깐 보여 주고 싶을 때는 버튼 한 번이나 `⌃⌥S`로 재실행 없이 노출과 비노출을 바로 오갈 수 있습니다.
 
+### 실제 유튜브 라이브 중 탄생·시연 영상 (`21:55–23:02`)
+
+Kuroko는 실제 유튜브 라이브 방송을 진행하면서 즉석에서 제작해 바로 시연한 도구입니다. 아래 미리보기를 누르면 [**21:55**](https://www.youtube.com/watch?v=Y6Dv98GTu38&t=1315s) 시연 구간부터 바로 재생됩니다.
+
+- [`21:55`](https://www.youtube.com/watch?v=Y6Dv98GTu38&t=1315s) — 방송 도중 만든 비노출 채팅 HUD 첫 공개 및 OBS·스크린샷 비노출 확인
+- [`22:27`](https://www.youtube.com/watch?v=Y6Dv98GTu38&t=1347s) — 로컬 화면에는 채팅창이 선명하게 보이지만 방송 송출 화면에서는 제외되는 구조 시연
+- [`22:57`](https://www.youtube.com/watch?v=Y6Dv98GTu38&t=1377s) — [Rikugan](https://github.com/mangowhoiscloud/rikugan)의 비노출 오버레이 계층에서 파생된 배경 소개
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Y6Dv98GTu38&t=1315s">
+    <img src="https://i.ytimg.com/vi/Y6Dv98GTu38/maxresdefault.jpg" alt="Kuroko 유튜브 라이브 소개 및 시연 영상 보기 (21:55 시작)" width="92%" />
+  </a>
+</p>
+
 ### OBS 실시간 비노출과 노출 전환 데모 영상
 
 아래 미리보기를 누르면 [`assets/kuroko_demo.mp4`](https://github.com/mangowhoiscloud/kuroko/raw/main/assets/kuroko_demo.mp4) 원본 데모 영상을 볼 수 있습니다. 실제 화면 오른쪽 위에는 채팅 HUD가 떠 있지만 중앙의 OBS 미리보기 화면에는 전혀 잡히지 않으며, 버튼 하나로 노출과 비노출이 즉시 전환됩니다.
